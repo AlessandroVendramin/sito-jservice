@@ -101,7 +101,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 45 min
                 <br />
-                <strong>Prezzo:</strong> 70,00 € (fisso)
+                <strong>Prezzo:</strong> 80,00 € (fisso)
               </p>
               <p className="muted">
                 Pulizia completa degli ambienti principali e del bagno, con particolare attenzione alle superfici di contatto e
@@ -181,7 +181,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 190 min
                 <br />
-                <strong>Prezzo:</strong> 170,00 € (fisso)
+                <strong>Prezzo:</strong> 150,00 € (fisso)
               </p>
               <p className="muted">
                 Servizio completo pensato per abitazioni ampie, con più camere e bagni, per assicurare continuità operativa e
@@ -250,7 +250,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 120 min
                 <br />
-                <strong>Prezzo:</strong> 150,00 € (fisso)
+                <strong>Prezzo:</strong> 180,00 € (fisso)
               </p>
               <p className="muted">
                 Pulizia intensiva di ogni area, ideale dopo lunghi periodi di inutilizzo o prima di una nuova occupazione.
@@ -276,7 +276,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 150 min
                 <br />
-                <strong>Prezzo:</strong> 200,00 € (fisso)
+                <strong>Prezzo:</strong> 250,00 € (fisso)
               </p>
               <p className="muted">
                 Intervento completo su tutti gli ambienti, con particolare attenzione a cucina e bagno.
@@ -302,7 +302,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 180 min
                 <br />
-                <strong>Prezzo:</strong> 250,00 € (fisso)
+                <strong>Prezzo:</strong> 300,00 € (fisso)
               </p>
               <p className="muted">
                 Pulizia profonda e dettagliata per appartamenti di dimensioni medio-grandi.
@@ -328,7 +328,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 240 min
                 <br />
-                <strong>Prezzo:</strong> 300,00 € (fisso)
+                <strong>Prezzo:</strong> 350,00 € (fisso)
               </p>
               <p className="muted">
                 Servizio di alto livello per abitazioni ampie, ideale per riportare l'immobile a uno stato ottimale.
@@ -354,7 +354,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 210 min
                 <br />
-                <strong>Prezzo:</strong> 350,00 € (fisso)
+                <strong>Prezzo:</strong> 400,00 € (fisso)
               </p>
               <p className="muted">
                 Pulizia di fondo completa e strutturata per grandi superfici, con standard professionali elevati.

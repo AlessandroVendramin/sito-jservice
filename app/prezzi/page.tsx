@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Prezzi Pulizie Professionali Jesolo',
-  description: 'Prezzi trasparenti per servizi di pulizia a Jesolo. Pulizia di cambio da 70€, pulizia di fondo da 150€, ripasso 50€. Preventivo gratuito in 24 ore.',
+  description: 'Prezzi trasparenti per servizi di pulizia a Jesolo. Pulizia di cambio da 80€, pulizia di fondo da 180€, ripasso 50€. Preventivo gratuito in 24 ore.',
   keywords: ['prezzi pulizie jesolo', 'costo pulizia appartamento jesolo', 'tariffe pulizie professionali', 'preventivo pulizie jesolo'],
   openGraph: {
     title: 'Prezzi Pulizie Professionali Jesolo | JService',
