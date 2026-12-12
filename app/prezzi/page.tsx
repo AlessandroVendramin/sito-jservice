@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'Prezzi Pulizie Professionali Jesolo',
-  description: 'Prezzi trasparenti per servizi di pulizia a Jesolo. Pulizia di cambio da 80€, pulizia di fondo da 180€, ripasso 50€. Preventivo gratuito in 24 ore.',
+  description: 'Prezzi trasparenti per servizi di pulizia a Jesolo. Pulizia di cambio da 80€, pulizia di fondo da 180€, ripasso 50€ (IVA esclusa). Preventivo gratuito in 24 ore.',
   keywords: ['prezzi pulizie jesolo', 'costo pulizia appartamento jesolo', 'tariffe pulizie professionali', 'preventivo pulizie jesolo'],
   openGraph: {
     title: 'Prezzi Pulizie Professionali Jesolo | JService',
@@ -28,7 +28,7 @@ export default function PrezziPage() {
           <h1 className="page-title">Prezzi trasparenti</h1>
           <p className="muted">
             Piani chiari per esigenze diverse. I prezzi possono variare in base a metratura, frequenza e condizioni
-            degli ambienti. Preventivo gratuito in 24 ore.
+            degli ambienti. Tutti i prezzi sono IVA esclusa. Preventivo gratuito in 24 ore.
           </p>
         </div>
       </section>
@@ -37,7 +37,7 @@ export default function PrezziPage() {
         <div className="container pricing-grid">
           <div className="plan">
             <div className="name">Base</div>
-            <div className="price">da €30/ora</div>
+            <div className="price">da €30/ora + IVA</div>
             <div className="note">Pulizia essenziale per piccoli ambienti</div>
             <ul>
               <li>Pavimenti e spolvero superfici</li>
@@ -51,7 +51,7 @@ export default function PrezziPage() {
 
           <div className="plan">
             <div className="name">Standard</div>
-            <div className="price">da €30/ora</div>
+            <div className="price">da €30/ora + IVA</div>
             <div className="note">Per case e uffici con necessità regolari</div>
             <ul>
               <li>Tutto del piano Base</li>

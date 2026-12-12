@@ -96,8 +96,15 @@ export default function FaqPage() {
                   <summary>I prezzi sono fissi o possono variare?</summary>
                   <p className="muted">
                     Per i servizi standard (ripasso, cambio, fondo) i prezzi sono fissi in base alla tipologia 
-                    di appartamento. Per le pulizie straordinarie il prezzo è orario (30€/ora) e viene definito 
+                    di appartamento. Per le pulizie straordinarie il prezzo è orario (30€/ora + IVA) e viene definito 
                     in base alle specifiche esigenze. Tutti i dettagli sono sempre comunicati nel preventivo.
+                  </p>
+                </details>
+                <details className="faq-item">
+                  <summary>I prezzi sono comprensivi di IVA?</summary>
+                  <p className="muted">
+                    No, tutti i prezzi indicati sul sito sono IVA esclusa. L&apos;IVA di legge viene aggiunta in fattura.
+                    I prezzi comprendono materiali di consumo, attrezzature e dispositivi di protezione.
                   </p>
                 </details>
                 <details className="faq-item">

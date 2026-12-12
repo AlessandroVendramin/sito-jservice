@@ -13,14 +13,14 @@ type PricedService = {
 const BIANCHERIA: PricedService[] = [
   {
     title: 'Kit Biancheria Matrimoniale',
-    price: '18,00 € (a kit)',
+    price: '18,00 € + IVA (a kit)',
     text: 'Fornitura e cambio di lenzuola e asciugamani per letto matrimoniale, puliti e pronti per l\'arrivo degli ospiti.',
     image: '/assets-photos/servizi/kit-biancheria-matrimoniale.jpg',
     bookingUrl: BOOKING_URLS.kitBiancheriaMatrimoniale,
   },
   {
     title: 'Kit Biancheria Singolo',
-    price: '13,00 € (a kit)',
+    price: '13,00 € + IVA (a kit)',
     text: 'Fornitura e cambio di lenzuola e asciugamani per letto singolo, da abbinare alla pulizia di cambio.',
     image: '/assets-photos/servizi/kit-biancheria-singolo.jpg',
     bookingUrl: BOOKING_URLS.kitBiancheriaSingolo,
@@ -30,14 +30,14 @@ const BIANCHERIA: PricedService[] = [
 const LAVAGGI: PricedService[] = [
   {
     title: 'Lavaggi Esterni con Idropulitrice',
-    price: '40,00 € / ora',
+    price: '40,00 € / ora + IVA',
     text: 'Lavaggio ad alta pressione di tende, pavimentazioni esterne, terrazze e piscine.',
     image: '/assets-photos/servizi/idropulitrice.jpg',
     bookingUrl: BOOKING_URLS.lavaggiEsterniIdropulitrice,
   },
   {
     title: 'Pulizia con Monospazzola',
-    price: '40,00 € / ora',
+    price: '40,00 € / ora + IVA',
     text: 'Pulizia profonda di pavimenti, moquette e tappeti con monospazzola professionale.',
     image: '/assets-photos/servizi/monospazzola.jpg',
     bookingUrl: BOOKING_URLS.puliziaMonospazzola,
@@ -47,14 +47,14 @@ const LAVAGGI: PricedService[] = [
 const SANIFICAZIONI: PricedService[] = [
   {
     title: 'Sanificazioni Manuali',
-    price: '35,00 € / ora',
+    price: '35,00 € / ora + IVA',
     text: 'Sanificazione manuale di appartamenti dal monolocale al pentalocale, con prodotti specifici su superfici e punti di contatto.',
     image: '/assets-photos/servizi/sanificazione-manuale.jpg',
     bookingUrl: BOOKING_URLS.sanificazioniManuali,
   },
   {
     title: 'Sanificazione con Ozono / Perossido',
-    price: '2,50 € / m² (minimo 50 m²)',
+    price: '2,50 € / m² + IVA (minimo 50 m²)',
     text: 'Sanificazione professionale degli ambienti mediante macchina a ozono e atomizzatore a perossido.',
     image: '/assets-photos/servizi/sanificazione-ozono.jpg',
     bookingUrl: BOOKING_URLS.sanificazioneOzono,
@@ -183,6 +183,9 @@ export default function ServiziPage() {
             Pulizie professionali con un approccio essenziale e affidabile. Interventi pianificati in base
             agli spazi e agli standard richiesti, con checklist chiare e controllo qualità.
           </p>
+          <p className="muted" style={{ marginTop: 12 }}>
+            <strong>Tutti i prezzi indicati sono IVA esclusa.</strong>
+          </p>
         </div>
       </section>
 
@@ -211,7 +214,7 @@ export default function ServiziPage() {
             </div>
             <h3>Ripasso e Controllo</h3>
             <p><strong>Durata:</strong> 60 min</p>
-            <p><strong>Prezzo:</strong> 50,00 € (fisso)</p>
+            <p><strong>Prezzo:</strong> 50,00 € + IVA (fisso)</p>
             <p className="muted">
               Intervento leggero di verifica generale dell'appartamento, ideale come controllo qualità tra una pulizia e
               l'altra. Include il riordino degli ambienti, la rimozione di polvere superficiale e il controllo dello stato
@@ -253,7 +256,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 45 min
                 <br />
-                <strong>Prezzo:</strong> 80,00 € (fisso)
+                <strong>Prezzo:</strong> 80,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia completa degli ambienti principali e del bagno, con particolare attenzione alle superfici di contatto e
@@ -280,7 +283,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 60 min
                 <br />
-                <strong>Prezzo:</strong> 100,00 € (fisso)
+                <strong>Prezzo:</strong> 100,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Intervento mirato su zona giorno, camera, bagno e cucina, per garantire un ambiente pulito e pronto
@@ -307,7 +310,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 75 min
                 <br />
-                <strong>Prezzo:</strong> 120,00 € (fisso)
+                <strong>Prezzo:</strong> 120,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia accurata di tutti gli ambienti, ideale per appartamenti di medie dimensioni con più stanze.
@@ -333,7 +336,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 180 min
                 <br />
-                <strong>Prezzo:</strong> 150,00 € (fisso)
+                <strong>Prezzo:</strong> 150,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Servizio completo pensato per abitazioni ampie, con più camere e bagni, per assicurare continuità operativa e
@@ -360,7 +363,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 190 min
                 <br />
-                <strong>Prezzo:</strong> 180,00 € (fisso)
+                <strong>Prezzo:</strong> 180,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia di cambio approfondita per grandi appartamenti, con intervento strutturato su tutti gli ambienti.
@@ -402,7 +405,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 120 min
                 <br />
-                <strong>Prezzo:</strong> 180,00 € (fisso)
+                <strong>Prezzo:</strong> 180,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia intensiva di ogni area, ideale dopo lunghi periodi di inutilizzo o prima di una nuova occupazione.
@@ -428,7 +431,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 150 min
                 <br />
-                <strong>Prezzo:</strong> 250,00 € (fisso)
+                <strong>Prezzo:</strong> 250,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Intervento completo su tutti gli ambienti, con particolare attenzione a cucina e bagno.
@@ -454,7 +457,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 180 min
                 <br />
-                <strong>Prezzo:</strong> 300,00 € (fisso)
+                <strong>Prezzo:</strong> 300,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia profonda e dettagliata per appartamenti di dimensioni medio-grandi.
@@ -480,7 +483,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 210 min
                 <br />
-                <strong>Prezzo:</strong> 350,00 € (fisso)
+                <strong>Prezzo:</strong> 350,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Servizio di alto livello per abitazioni ampie, ideale per riportare l'immobile a uno stato ottimale.
@@ -506,7 +509,7 @@ export default function ServiziPage() {
               <p>
                 <strong>Durata:</strong> 240 min
                 <br />
-                <strong>Prezzo:</strong> 400,00 € (fisso)
+                <strong>Prezzo:</strong> 400,00 € + IVA (fisso)
               </p>
               <p className="muted">
                 Pulizia di fondo completa e strutturata per grandi superfici, con standard professionali elevati.
@@ -547,7 +550,7 @@ export default function ServiziPage() {
             <p>
               <strong>Durata:</strong> 60 min
               <br />
-              <strong>Prezzo:</strong> 30,00 € / ora
+              <strong>Prezzo:</strong> 30,00 € / ora + IVA
             </p>
             <p className="muted">
               Servizi personalizzati per esigenze specifiche (es. pulizie mirate, interventi post-lavori, trattamenti
@@ -637,6 +640,11 @@ export default function ServiziPage() {
         <div className="container centered">
           <p className="muted">
             Tutti i servizi possono essere adattati in base alle esigenze specifiche dell'immobile e del cliente.
+          </p>
+          <p className="muted" style={{ marginTop: 12, fontSize: 14 }}>
+            I prezzi si intendono al netto dell&apos;IVA di legge e comprendono materiali di consumo, attrezzature e
+            dispositivi di protezione individuale. Sono esclusi gli eventuali oneri per la sicurezza (Piano Operativo
+            di Sicurezza), se richiesto.
           </p>
         </div>
       </section>
