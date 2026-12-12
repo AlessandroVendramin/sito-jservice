@@ -12,7 +12,13 @@ const SERVICE_OPTIONS = [
   'Pulizia Uffici e Attività Commerciali',
   'Servizi Straordinari',
   'Sanificazione',
+  'Kit Biancheria',
+  'Lavaggi Esterni / Monospazzola',
   'Manutenzione Ordinaria',
+  'Portierato',
+  'Tinteggiatura e Cartongesso',
+  'Lavaggio Pannelli Fotovoltaici',
+  'Giardinaggio',
 ] as const;
 
 const HOME_SERVICES = [

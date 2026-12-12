@@ -2,10 +2,162 @@ import Image from 'next/image';
 import type { Metadata } from 'next';
 import { BOOKING_URLS } from '../lib/booking-urls';
 
+type PricedService = {
+  title: string;
+  price: string;
+  text: string;
+  image: string;
+  bookingUrl: string;
+};
+
+const BIANCHERIA: PricedService[] = [
+  {
+    title: 'Kit Biancheria Matrimoniale',
+    price: '18,00 € (a kit)',
+    text: 'Fornitura e cambio di lenzuola e asciugamani per letto matrimoniale, puliti e pronti per l\'arrivo degli ospiti.',
+    image: '/assets-photos/servizi/kit-biancheria-matrimoniale.jpg',
+    bookingUrl: BOOKING_URLS.kitBiancheriaMatrimoniale,
+  },
+  {
+    title: 'Kit Biancheria Singolo',
+    price: '13,00 € (a kit)',
+    text: 'Fornitura e cambio di lenzuola e asciugamani per letto singolo, da abbinare alla pulizia di cambio.',
+    image: '/assets-photos/servizi/kit-biancheria-singolo.jpg',
+    bookingUrl: BOOKING_URLS.kitBiancheriaSingolo,
+  },
+];
+
+const LAVAGGI: PricedService[] = [
+  {
+    title: 'Lavaggi Esterni con Idropulitrice',
+    price: '40,00 € / ora',
+    text: 'Lavaggio ad alta pressione di tende, pavimentazioni esterne, terrazze e piscine.',
+    image: '/assets-photos/servizi/idropulitrice.jpg',
+    bookingUrl: BOOKING_URLS.lavaggiEsterniIdropulitrice,
+  },
+  {
+    title: 'Pulizia con Monospazzola',
+    price: '40,00 € / ora',
+    text: 'Pulizia profonda di pavimenti, moquette e tappeti con monospazzola professionale.',
+    image: '/assets-photos/servizi/monospazzola.jpg',
+    bookingUrl: BOOKING_URLS.puliziaMonospazzola,
+  },
+];
+
+const SANIFICAZIONI: PricedService[] = [
+  {
+    title: 'Sanificazioni Manuali',
+    price: '35,00 € / ora',
+    text: 'Sanificazione manuale di appartamenti dal monolocale al pentalocale, con prodotti specifici su superfici e punti di contatto.',
+    image: '/assets-photos/servizi/sanificazione-manuale.jpg',
+    bookingUrl: BOOKING_URLS.sanificazioniManuali,
+  },
+  {
+    title: 'Sanificazione con Ozono / Perossido',
+    price: '2,50 € / m² (minimo 50 m²)',
+    text: 'Sanificazione professionale degli ambienti mediante macchina a ozono e atomizzatore a perossido.',
+    image: '/assets-photos/servizi/sanificazione-ozono.jpg',
+    bookingUrl: BOOKING_URLS.sanificazioneOzono,
+  },
+];
+
+type QuoteService = { title: string; text: string; image: string; bookingUrl: string };
+
+const SU_PREVENTIVO: QuoteService[] = [
+  {
+    title: 'Piccole Manutenzioni',
+    text: 'Riparazione persiane e piccoli interventi idraulici ed elettrici negli appartamenti, dal lunedì al venerdì nel periodo estivo.',
+    image: '/assets-photos/servizi/piccole-manutenzioni.jpg',
+    bookingUrl: BOOKING_URLS.piccoleManutenzioni,
+  },
+  {
+    title: 'Portierato Diurno',
+    text: 'Servizio di portierato diurno per residence e condomini.',
+    image: '/assets-photos/servizi/portierato.jpg',
+    bookingUrl: BOOKING_URLS.portieratoDiurno,
+  },
+  {
+    title: 'Tinteggiatura e Cartongesso',
+    text: 'Lavori di tinteggiatura interna e realizzazione di opere in cartongesso.',
+    image: '/assets-photos/servizi/tinteggiatura-cartongesso.jpg',
+    bookingUrl: BOOKING_URLS.tinteggiaturaCartongesso,
+  },
+  {
+    title: 'Lavaggio Pannelli Fotovoltaici',
+    text: 'Pulizia dei pannelli fotovoltaici con acqua deionizzata, senza residui e senza danneggiare le superfici.',
+    image: '/assets-photos/servizi/pannelli-fotovoltaici.jpg',
+    bookingUrl: BOOKING_URLS.lavaggioPannelliFotovoltaici,
+  },
+  {
+    title: 'Lavaggi Esterni con Piattaforma Aerea',
+    text: 'Lavaggio di facciate, vetrate e superfici esterne in quota con piattaforma aerea.',
+    image: '/assets-photos/servizi/piattaforma-aerea.jpg',
+    bookingUrl: BOOKING_URLS.lavaggiPiattaformaAerea,
+  },
+  {
+    title: 'Giardinaggio e Manutenzione del Verde',
+    text: 'Realizzazione di giardini, mantenimento del verde, sfalcio prati e potature.',
+    image: '/assets-photos/servizi/giardinaggio.jpg',
+    bookingUrl: BOOKING_URLS.giardinaggio,
+  },
+];
+
+function PricedCard({ service }: { service: PricedService }) {
+  return (
+    <div className="card">
+      <div className="card-media">
+        <Image
+          src={service.image}
+          alt={service.title}
+          fill
+          sizes="(max-width: 900px) 100vw, 50vw"
+          style={{ objectFit: 'cover' }}
+        />
+      </div>
+      <h3>{service.title}</h3>
+      <p>
+        <strong>Prezzo:</strong> {service.price}
+      </p>
+      <p className="muted">{service.text}</p>
+      <div className="actions">
+        <a className="button button-secondary" href="#" data-open-drawer="preventivo" data-booking-url={service.bookingUrl}>
+          Richiedi preventivo
+        </a>
+      </div>
+    </div>
+  );
+}
+
+function QuoteCard({ service }: { service: QuoteService }) {
+  return (
+    <div className="card">
+      <div className="card-media">
+        <Image
+          src={service.image}
+          alt={service.title}
+          fill
+          sizes="(max-width: 900px) 100vw, 50vw"
+          style={{ objectFit: 'cover' }}
+        />
+      </div>
+      <h3>{service.title}</h3>
+      <p>
+        <strong>Prezzo:</strong> su preventivo
+      </p>
+      <p className="muted">{service.text}</p>
+      <div className="actions">
+        <a className="button button-secondary" href="#" data-open-drawer="preventivo" data-booking-url={service.bookingUrl}>
+          Richiedi preventivo
+        </a>
+      </div>
+    </div>
+  );
+}
+
 export const metadata: Metadata = {
   title: 'Servizi di Pulizia Professionali',
-  description: 'Servizi di pulizia professionali a Jesolo: pulizia di cambio per appartamenti vacanze, pulizia di fondo, ripasso e controllo, pulizie straordinarie. Prezzi trasparenti e preventivi gratuiti.',
-  keywords: ['servizi pulizia jesolo', 'pulizia cambio appartamenti', 'pulizia fondo jesolo', 'pulizie straordinarie jesolo', 'ripasso controllo pulizia'],
+  description: 'Servizi di pulizia professionali a Jesolo: pulizia di cambio e di fondo per appartamenti vacanze, kit biancheria, sanificazioni, lavaggi esterni, piccole manutenzioni e giardinaggio. Prezzi trasparenti e preventivi gratuiti.',
+  keywords: ['servizi pulizia jesolo', 'pulizia cambio appartamenti', 'pulizia fondo jesolo', 'pulizie straordinarie jesolo', 'ripasso controllo pulizia', 'kit biancheria jesolo', 'sanificazione ozono jesolo', 'lavaggio pannelli fotovoltaici jesolo', 'manutenzione appartamenti jesolo'],
   openGraph: {
     title: 'Servizi di Pulizia Professionali a Jesolo | JService',
     description: 'Servizi di pulizia professionali a Jesolo: pulizia di cambio, pulizia di fondo, ripasso e pulizie straordinarie. Preventivi gratuiti.',
@@ -179,7 +331,7 @@ export default function ServiziPage() {
               </div>
               <h3>Quadrilocale</h3>
               <p>
-                <strong>Durata:</strong> 190 min
+                <strong>Durata:</strong> 180 min
                 <br />
                 <strong>Prezzo:</strong> 150,00 € (fisso)
               </p>
@@ -206,7 +358,7 @@ export default function ServiziPage() {
               </div>
               <h3>Pentalocale</h3>
               <p>
-                <strong>Durata:</strong> 180 min
+                <strong>Durata:</strong> 190 min
                 <br />
                 <strong>Prezzo:</strong> 180,00 € (fisso)
               </p>
@@ -326,7 +478,7 @@ export default function ServiziPage() {
               </div>
               <h3>Quadrilocale</h3>
               <p>
-                <strong>Durata:</strong> 240 min
+                <strong>Durata:</strong> 210 min
                 <br />
                 <strong>Prezzo:</strong> 350,00 € (fisso)
               </p>
@@ -352,7 +504,7 @@ export default function ServiziPage() {
               </div>
               <h3>Pentalocale</h3>
               <p>
-                <strong>Durata:</strong> 210 min
+                <strong>Durata:</strong> 240 min
                 <br />
                 <strong>Prezzo:</strong> 400,00 € (fisso)
               </p>
@@ -407,6 +559,76 @@ export default function ServiziPage() {
                 Richiedi preventivo
               </a>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="line-above" style={{ marginTop: 40 }} />
+
+      <section className="section" id="biancheria">
+        <div className="container">
+          <p className="muted" style={{ marginTop: 24 }}>05.</p>
+          <h2>Servizio Biancheria</h2>
+          <p className="muted">
+            Fornitura di kit biancheria (lenzuola e asciugamani) per appartamenti e case vacanza, da abbinare alla
+            pulizia di cambio.
+          </p>
+          <div className="grid-2" style={{ marginTop: 24 }}>
+            {BIANCHERIA.map((service) => (
+              <PricedCard key={service.title} service={service} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="line-above" style={{ marginTop: 40 }} />
+
+      <section className="section" id="lavaggi-speciali">
+        <div className="container">
+          <p className="muted" style={{ marginTop: 24 }}>06.</p>
+          <h2>Lavaggi Esterni e Pavimenti</h2>
+          <p className="muted">
+            Interventi con macchinari professionali per esterni, tende, piscine, pavimenti, moquette e tappeti.
+          </p>
+          <div className="grid-2" style={{ marginTop: 24 }}>
+            {LAVAGGI.map((service) => (
+              <PricedCard key={service.title} service={service} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="line-above" style={{ marginTop: 40 }} />
+
+      <section className="section" id="sanificazioni">
+        <div className="container">
+          <p className="muted" style={{ marginTop: 24 }}>07.</p>
+          <h2>Sanificazioni</h2>
+          <p className="muted">
+            Sanificazione degli ambienti con metodo manuale oppure con macchina a ozono e atomizzatore a perossido.
+          </p>
+          <div className="grid-2" style={{ marginTop: 24 }}>
+            {SANIFICAZIONI.map((service) => (
+              <PricedCard key={service.title} service={service} />
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <div className="line-above" style={{ marginTop: 40 }} />
+
+      <section className="section" id="altri-servizi">
+        <div className="container">
+          <p className="muted" style={{ marginTop: 24 }}>08.</p>
+          <h2>Manutenzioni e Altri Servizi</h2>
+          <p className="muted">
+            Oltre alle pulizie, offriamo servizi di manutenzione e cura delle strutture. Prezzo su preventivo in base
+            all&apos;intervento: richiedilo e ti rispondiamo entro 24 ore.
+          </p>
+          <div className="grid-2" style={{ marginTop: 24 }}>
+            {SU_PREVENTIVO.map((service) => (
+              <QuoteCard key={service.title} service={service} />
+            ))}
           </div>
         </div>
       </section>

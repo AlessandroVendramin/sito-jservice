@@ -85,6 +85,86 @@ export function StructuredData() {
             description: 'Servizi personalizzati per esigenze specifiche',
           },
         },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Kit Biancheria',
+            description: 'Fornitura kit lenzuola e asciugamani per appartamenti',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Lavaggi Esterni con Idropulitrice',
+            description: 'Lavaggio di tende, pavimenti e piscine',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Pulizia con Monospazzola',
+            description: 'Pulizia di pavimenti, moquette e tappeti',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Sanificazioni',
+            description: 'Sanificazione manuale e con ozono/perossido',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Piccole Manutenzioni',
+            description: 'Riparazioni di persiane, piccoli interventi idraulici ed elettrici',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Portierato Diurno',
+            description: 'Portierato per residence e condomini',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Tinteggiatura e Cartongesso',
+            description: 'Lavori di tinteggiatura interna e cartongesso',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Lavaggio Pannelli Fotovoltaici',
+            description: 'Lavaggio con acqua deionizzata',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Lavaggi Esterni con Piattaforma Aerea',
+            description: 'Lavaggi esterni in quota',
+          },
+        },
+        {
+          '@type': 'Offer',
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Giardinaggio',
+            description: 'Realizzazione giardini, manutenzione del verde, sfalcio e potature',
+          },
+        },
       ],
     },
     sameAs: [
